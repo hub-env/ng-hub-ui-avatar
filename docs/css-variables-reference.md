@@ -57,7 +57,7 @@ hub-avatar.brand {
 | `--hub-ref-border-width` | `1px` |
 | `--hub-ref-font-family-base` | `system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif` |
 | `--hub-sys-surface-page` | `#fff` |
-| `--hub-sys-text-primary` | `#212529` |
+| `--hub-sys-text-body` | `#212529` |
 | `--hub-sys-text-muted` | `#6c757d` |
 | `--hub-sys-color-primary` | — (default avatar accent) |
 | `--hub-sys-color-secondary` | — (default badge fill) |

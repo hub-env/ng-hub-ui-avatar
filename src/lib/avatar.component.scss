@@ -240,7 +240,7 @@ $hub-avatar-semantic: primary, secondary, success, danger, warning, info, neutra
 // of the avatar accent slot (set via `badgeColor`), so it keeps its own fixup.
 :host([data-badge-color='warning']),
 :host([data-badge-color='light']) {
-	--hub-avatar-badge-text-color: var(--hub-sys-text-primary, #212529);
+	--hub-avatar-badge-text-color: var(--hub-sys-text-body, #212529);
 }
 
 // ─── Stacked group ───────────────────────────────────────────────────────────
