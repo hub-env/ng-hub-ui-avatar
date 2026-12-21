@@ -137,7 +137,7 @@ Opt-in corner overlay: a plain **dot** (`badge`) or a **labelled** pill (`badge=
 | `--hub-avatar-badge-ring-width` | `max(2px, calc(var(--hub-avatar-size, 50px) * 0.05))` | Width of the ring around the badge |
 | `--hub-avatar-badge-ring-color` | `var(--hub-sys-surface-page, #fff)` | Colour of the ring around the badge |
 | `--hub-avatar-badge-color` | `var(--hub-sys-color-secondary, #6c757d)` | Badge fill (neutral default; semantic via `badgeColor`) |
-| `--hub-avatar-badge-text-color` | `var(--hub-ref-color-white, #fff)` | Badge label text colour |
+| `--hub-avatar-badge-text-color` | `oklch(from var(--hub-avatar-badge-color) clamp(0, (0.62 - l) * 1000, 1) 0 h)` | Badge label text colour |
 | `--hub-avatar-badge-font-size` | `calc(var(--hub-avatar-size, 50px) * 0.22)` | Badge label font size |
 | `--hub-avatar-badge-padding` | `calc(var(--hub-avatar-size, 50px) * 0.08)` | Badge label inline padding |
 

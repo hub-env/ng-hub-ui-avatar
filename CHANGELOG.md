@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [22.15.3] - 2026-12-21
+
+### Fixed
+
+- **Badge labels read on any fill.** `--hub-avatar-badge-text-color` was a fixed white, about 2.4:1 on the lighter accents of the dark themes, and needed a special case for `warning` and `light`. It is now black or white, whichever reads on the badge colour (the `-on` formula of `ng-hub-ui-ds`), so it also holds for a custom `badgeColor`. The special case is gone.
+
 ## [22.15.2] - 2026-10-26
 
 ### Changed

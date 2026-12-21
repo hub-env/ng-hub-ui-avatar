@@ -54,7 +54,10 @@
 	--hub-avatar-badge-ring-color: var(--hub-sys-surface-page, #fff);
 	// Default badge fill — neutral; pick a semantic colour with the `badgeColor` input.
 	--hub-avatar-badge-color: var(--hub-sys-color-secondary, #6c757d);
-	--hub-avatar-badge-text-color: var(--hub-ref-color-white, #fff);
+	// Black or white, whichever reads on the fill: the ds `-on` formula applied to the badge's
+	// own colour, so it also holds for a custom `badgeColor` and for the lighter accents of
+	// the dark themes, where a fixed white measured 2.4:1.
+	--hub-avatar-badge-text-color: oklch(from var(--hub-avatar-badge-color) clamp(0, (0.62 - l) * 1000, 1) 0 h);
 	--hub-avatar-badge-font-size: calc(var(--hub-avatar-size, 50px) * 0.22);
 	--hub-avatar-badge-padding: calc(var(--hub-avatar-size, 50px) * 0.08);
 
@@ -235,13 +238,6 @@ $hub-avatar-semantic: primary, secondary, success, danger, warning, info, neutra
 //   hub-avatar[data-badge-color='brand'] { --hub-avatar-badge-color: var(--hub-sys-color-brand); }
 //
 // (`hub-avatar-color-variants(('brand': …))` emits both rules in one include.)
-
-// Badge labels: light badge fills need dark text. The badge colour is independent
-// of the avatar accent slot (set via `badgeColor`), so it keeps its own fixup.
-:host([data-badge-color='warning']),
-:host([data-badge-color='light']) {
-	--hub-avatar-badge-text-color: var(--hub-sys-text-body, #212529);
-}
 
 // ─── Stacked group ───────────────────────────────────────────────────────────
 // Wrap several <hub-avatar> in a `.hub-avatar-group` to overlap them; each gets
