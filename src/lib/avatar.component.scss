@@ -1,5 +1,5 @@
-:root,
-:host {
+// Zero specificity, so `hub-avatar { --hub-…: … }` in the host application wins over these defaults.
+:where(:host) {
 	--hub-avatar-size: 50px;
 	--hub-avatar-overflow: hidden;
 	--hub-avatar-border-radius-round: 50%;
