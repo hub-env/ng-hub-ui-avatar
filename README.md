@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved.** The code of `ng-hub-ui-avatar` lives in [`hub-ui`](https://github.com/hub-env/hub-ui/tree/main/projects/avatar), with the other Hub UI packages. Issues and pull requests go there. The npm package is the same.
+
 # ng-hub-ui-avatar
 
 [Español](./README.es.md) | **English**
